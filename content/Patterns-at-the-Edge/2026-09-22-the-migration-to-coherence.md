@@ -24,7 +24,7 @@ tags:
 
 September 22, 2026 · A Patterns at the Edge note
 
-In two earlier notes this year — [What I Saw in Meta — And What the Lens Keeps Showing](https://garden.pythiacapital.io/Essays/2026-04-07-what-i-saw-in-meta) and [Meta: Coherent Alternatives](https://garden.pythiacapital.io/Essays/2026-04-23-Meta-Coherent-Alternatives) — I wrote that the living-systems lens keeps showing things about Meta that conventional analysis only sees after a jury has already spoken.
+In two earlier notes this year — [[Essays/2026-04-07-what-i-saw-in-meta|What I Saw in Meta — And What the Lens Keeps Showing]] and [[Essays/2026-04-23-Meta-Coherent-Alternatives|Meta: Coherent Alternatives]] — I wrote that the living-systems lens keeps showing things about Meta that conventional analysis only sees after a jury has already spoken.
 
 This is not a retraction of those notes. It is the next reading in the same thread.
 
@@ -34,7 +34,7 @@ The same companies that spent years concentrating power, locking users into a si
 
 Not because the culture changed overnight. Because brittleness started to cost them.
 
-Living systems do not survive by maximizing one function. They survive by remaining able to yield, self-regulate, diversify, and keep their boundaries. Those are not slogans. They are the [12 permaculture principles](https://garden.pythiacapital.io/Framework/12-permaculture-principles) applied to capital and infrastructure: observe, catch and store energy, obtain a yield, accept feedback, produce no waste, integrate rather than specialize into a single point of failure.
+Living systems do not survive by maximizing one function. They survive by remaining able to yield, self-regulate, diversify, and keep their boundaries. Those are not slogans. They are the [[Framework/12-permaculture-principles|12 permaculture principles]] applied to capital and infrastructure: observe, catch and store energy, obtain a yield, accept feedback, produce no waste, integrate rather than specialize into a single point of failure.
 
 Three of the largest systems in technology are, in different ways, beginning to act as if those principles are real.
 
@@ -142,7 +142,7 @@ The lens keeps showing.
 
 *These notes publish here first. If the lens is useful to you, you can follow along — [subscribe to the garden list](https://buttondown.com/LynnMarie?tag=Garden).*
 
-*Related in the garden: [What I Saw in Meta](https://garden.pythiacapital.io/Essays/2026-04-07-what-i-saw-in-meta) · [Meta: Coherent Alternatives](https://garden.pythiacapital.io/Essays/2026-04-23-Meta-Coherent-Alternatives) · [Security by Design, Not as an Add-On](https://garden.pythiacapital.io/Essays/2026-05-04-security-by-design) · [12 Permaculture Principles](https://garden.pythiacapital.io/Framework/12-permaculture-principles)*
+*Related in the garden: [[Essays/2026-04-07-what-i-saw-in-meta|What I Saw in Meta]] · [[Essays/2026-04-23-Meta-Coherent-Alternatives|Meta: Coherent Alternatives]] · [[Essays/2026-05-04-security-by-design|Security by Design, Not as an Add-On]] · [[Framework/12-permaculture-principles|12 Permaculture Principles]]*
 
 ---
 

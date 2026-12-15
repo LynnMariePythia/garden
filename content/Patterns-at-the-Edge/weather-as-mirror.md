@@ -233,6 +233,6 @@ And when investors want to know "what's coming next that I'm not seeing yet," th
 
 [My Personal Digital Garden](https://garden.pythiacapital.io)
 
-[You Might Also Enjoy Reading My Other Vision Document: "What I Saw in 2022"](https://garden.pythiacapital.io/Patterns-at-the-Edge/what-i-saw-in-2022)
+[[Patterns-at-the-Edge/what-i-saw-in-2022|You Might Also Enjoy Reading My Other Vision Document: "What I Saw in 2022"]]
 
 [Sign Up for My Newsletter](https://buttondown.com/LynnMarie)

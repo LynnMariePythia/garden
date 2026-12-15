@@ -14,11 +14,11 @@ tags: [pollock-method, provenance, permaculture, resilience, single-points-of-fa
 
 ## The Pollock Method
 
-For the [Pythia Scrolls](https://edge.pythiacapital.io/scrolls), my investor research service, I use what I call my Pollock method. Years of notes, reading and observation go onto the canvas without forcing an order onto them too early. Run through the layers of my [Living Systems Investing framework ("LSI")](https://garden.pythiacapital.io/Framework/), the apparent mess resolves into a pattern, the way a Jackson Pollock painting looks like chaos up close and holds together from a step back. What looks random, the old blogs included, finds a living order through LSI rather than through forced linearity. The material doesn't have to be cleaned or sorted first. The principles supply the coherence.
+For the [Pythia Scrolls](https://edge.pythiacapital.io/scrolls), my investor research service, I use what I call my Pollock method. Years of notes, reading and observation go onto the canvas without forcing an order onto them too early. Run through the layers of my [[Framework/index|Living Systems Investing framework ("LSI")]], the apparent mess resolves into a pattern, the way a Jackson Pollock painting looks like chaos up close and holds together from a step back. What looks random, the old blogs included, finds a living order through LSI rather than through forced linearity. The material doesn't have to be cleaned or sorted first. The principles supply the coherence.
 
 The method began with chaos theory. My first encounter was James Gleick's [*Chaos: Making a New Science*](https://www.amazon.com/Chaos-Making-Science-James-Gleick/dp/0143113453), recommended to me by a former NASA executive, and I was mesmerized. For years I was disappointed to watch complexity science take over the story. I understand it better now. Chaos theory, for me, is something you experience: getting comfortable with uncertainty is a lived practice, not something you analyze from a distance. Complexity science is something you study, and it is entirely rational for institutes to study it, increasingly with AI. The two are yin and yang, and my method uses both.
 
-I don't run from the chaos part. It is the most beautiful part of the whole process, and it is where the [Edge of Chaos Collective](https://edge.pythiacapital.io/collective) came from. The edge of chaos is the zone of life: the narrow band between rigid order and dissolution where living systems are most creative, adaptive and alive. ([Edge of Chaos](https://garden.pythiacapital.io/Framework/edge-of-chaos))
+I don't run from the chaos part. It is the most beautiful part of the whole process, and it is where the [Edge of Chaos Collective](https://edge.pythiacapital.io/collective) came from. The edge of chaos is the zone of life: the narrow band between rigid order and dissolution where living systems are most creative, adaptive and alive. ([[Framework/edge-of-chaos|Edge of Chaos]])
 
 Collaborative AI is an essential part of it now. Years of notes, essays and observations are more than one mind can hold at once. Working with AI, I can lay all of it out, sort it across silos and test connections quickly. The AI does the counting, cross-referencing and synthesis. I do the sensing: noticing which threads carry life, and when the pattern is really there. Neither of us gets there alone.
 
@@ -30,7 +30,7 @@ That is the first permaculture principle, Observe and Interact, at its deepest l
 
 It is also why I have often felt out of step with efforts to save the world, even though I share the care that drives them. Good intentions are easily steered by the structures and funding around them, in ways that are hard to see from the inside. I couldn't see my own until I did the inner work. Utopian ideologies skip the compost. Living systems don't. Decay feeds the next growth, and the vultures matter too. They are out in large numbers now, cleaning up the mess in bad debt deals and forcing change on companies that wouldn't change on their own. My way of bringing opposing forces together honors that grit.
 
-My role is to make the unconscious visible, neutrally and without demonizing anyone. That ability has grown stronger as I have healed my own inversions. It is the least appreciated skill I have, and the one everything else rests on. ([Weather as a Mirror](https://garden.pythiacapital.io/Patterns-at-the-Edge/weather-as-mirror))
+My role is to make the unconscious visible, neutrally and without demonizing anyone. That ability has grown stronger as I have healed my own inversions. It is the least appreciated skill I have, and the one everything else rests on. ([[Patterns-at-the-Edge/weather-as-mirror|Weather as a Mirror]])
 
 Anyone can explain a pattern after the fact. The harder thing is to write it down first, put a date on it, and let time do the grading. This month's news gave me a chance to check some of my own dates: four of them, written years apart, that looked unrelated when I wrote them and form one pattern now that the world has caught up.
 
@@ -42,15 +42,15 @@ In March 2022 I wrote a small ebook, *Permaculture and Investing*, in about two 
 
 I wasn't predicting anything. I was observing systems that had already lost coherence with how living systems work. Read today, those examples look like forecasts. They weren't lucky guesses. They were the principles showing through.
 
-By early 2026 much of it had played out, and I tracked it principle by principle in [What I Saw in 2022](https://garden.pythiacapital.io/Patterns-at-the-Edge/what-i-saw-in-2022): the ESG backlash, the crypto winter, the collapse of profitless "growth stories," the regional bank failures and the supply chain wake-up. This month added more. Here are three of those principles, set against the past few weeks.
+By early 2026 much of it had played out, and I tracked it principle by principle in [[Patterns-at-the-Edge/what-i-saw-in-2022|What I Saw in 2022]]: the ESG backlash, the crypto winter, the collapse of profitless "growth stories," the regional bank failures and the supply chain wake-up. This month added more. Here are three of those principles, set against the past few weeks.
 
 ### Use and value diversity
 
 **Then:** markets dominated by a few players lose their ability to adapt. Monocultures are vulnerable to shocks, and a single dominant player is a single point of failure.
 
-**Now:** in two weeks this November, one cloud outage disabled email, identity and documents at once, including the tools people needed to coordinate a response. An FAA backup communications line turned out to share the same physical route as the primary line, so a single construction crew cut both. A backup that shares a route isn't a backup. It's the same crop planted twice. (Details and sources in [One Screen, Three Limits](https://garden.pythiacapital.io/Essays/2026-11-16-one-screen-three-limits).)
+**Now:** in two weeks this November, one cloud outage disabled email, identity and documents at once, including the tools people needed to coordinate a response. An FAA backup communications line turned out to share the same physical route as the primary line, so a single construction crew cut both. A backup that shares a route isn't a backup. It's the same crop planted twice. (Details and sources in [[Essays/2026-11-16-one-screen-three-limits|One Screen, Three Limits]].)
 
-The same pattern runs through portfolios. Many look diversified across public equities, venture and private equity, and turn out to be one bet in three costumes: the same cheap money, the same growth story, and a correlation that only shows up in a crisis. ([New Investment Models Needed, Revisited: Structure Across the Whole Capital Stack](https://garden.pythiacapital.io/Essays/2026-11-07-new-investment-models-needed-the-whole-capital-stack))
+The same pattern runs through portfolios. Many look diversified across public equities, venture and private equity, and turn out to be one bet in three costumes: the same cheap money, the same growth story, and a correlation that only shows up in a crisis. ([[Essays/2026-11-07-new-investment-models-needed-the-whole-capital-stack|New Investment Models Needed, Revisited: Structure Across the Whole Capital Stack]])
 
 ### Catch and store energy
 
@@ -58,35 +58,35 @@ The same pattern runs through portfolios. Many look diversified across public eq
 
 **Now:** the largest buildout of our time is meeting limits that can't be relabeled away: power, equipment, physical capacity. Capital can be borrowed in a quarter. A grid connection can't.
 
-In April I followed this into energy itself. The Strait of Hormuz and Europe's energy strain showed how brittle placeless, globalized energy systems are, and AI data-center loads threaten to overwhelm terrestrial capacity. Geography never went away. The coherent answer is a barbell with no fragile middle: ambitious abundance at one end, and distributed, place-rooted systems such as microgrids and regional energy loops at the other. ([The Barbell and the Map](https://garden.pythiacapital.io/Essays/2026-04-24-barbell-energy-innovation))
+In April I followed this into energy itself. The Strait of Hormuz and Europe's energy strain showed how brittle placeless, globalized energy systems are, and AI data-center loads threaten to overwhelm terrestrial capacity. Geography never went away. The coherent answer is a barbell with no fragile middle: ambitious abundance at one end, and distributed, place-rooted systems such as microgrids and regional energy loops at the other. ([[Essays/2026-04-24-barbell-energy-innovation|The Barbell and the Map]])
 
 This is what I hope a coherent barbell does: catch and store energy at both ends. Surplus is captured where it is abundant, and reserves are held close to where they are used, so no single line, plant or route can hold everyone hostage.
 
-The same barbell runs through everything I do. The center's job is to protect the generative edge, not to extract from it. When it does, the center becomes worth a relationship rather than something people merely endure. ([The Barbell: The Center Protects the Generative Edge](https://garden.pythiacapital.io/Essays/2026-08-05-the-barbell-center-protects-generative-edge))
+The same barbell runs through everything I do. The center's job is to protect the generative edge, not to extract from it. When it does, the center becomes worth a relationship rather than something people merely endure. ([[Essays/2026-08-05-the-barbell-center-protects-generative-edge|The Barbell: The Center Protects the Generative Edge]])
 
 ### Use edges, value the marginal
 
 **Then:** innovation happens at the boundaries between disciplines, and mainstream capital ignores those edges. I called that section "Where I Live." Since then, edge fields such as decentralized energy, longevity medicine and food as medicine have moved toward the mainstream.
 
-**Now:** as the center shows its fragility, attention is turning to open, modular, distributed alternatives. Even the largest players are being pushed in that direction. ([The Migration to Coherence](https://garden.pythiacapital.io/Patterns-at-the-Edge/2026-09-22-the-migration-to-coherence))
+**Now:** as the center shows its fragility, attention is turning to open, modular, distributed alternatives. Even the largest players are being pushed in that direction. ([[Patterns-at-the-Edge/2026-09-22-the-migration-to-coherence|The Migration to Coherence]])
 
 ## The thread under all three: upgraded Nash (2017)
 
 A Nash equilibrium is the point where no one gains by changing course alone. Too often it is a stalemate: everyone acts sensibly, and the group still ends up worse off. The upgrade is to design the structure so that the stable point is also the best outcome. Put simply, the individually rational move and the move that serves the whole become the same move. Most people aren't the problem. They care about the world and their families. The current system simply doesn't reward acting on that care. Change the structure, and care and self-interest point the same way.
 
-In March 2017 I asked whether win-win outcomes were realistic in today's world ([Is Chaos Really Bad? Are Win-Win Scenarios Really Possible?](https://garden.pythiacapital.io/Essays/2017-03-12-chaos-really-bad-win-win-scenarios-really-possible-world-today)). That July I argued that aligned, long-term investors could move small companies toward a better equilibrium ([Investing Using Complex Systems Principles Enable Nash Equilibrium: Optimal or Best Outcome](https://garden.pythiacapital.io/Essays/2017-07-20-sustainable-investing-principles-enable-nash-equilibrium-optimalbest-outcome)). In 2025 I updated that work for today's small-cap markets, detailing the structural imbalances that keep them from working ([Nash Equilibrium, Complex Systems Investing, Phoenixes Rising](https://garden.pythiacapital.io/Essays/2025-04-11-phoenix-investing-complex-systems-principles-applied-to-micro-to-mid-capital-investing)). I didn't have every answer, and I didn't need one to start. That is the first permaculture principle, observe: you can't fix what you don't understand.
+In March 2017 I asked whether win-win outcomes were realistic in today's world ([[Essays/2017-03-12-chaos-really-bad-win-win-scenarios-really-possible-world-today|Is Chaos Really Bad? Are Win-Win Scenarios Really Possible?]]). That July I argued that aligned, long-term investors could move small companies toward a better equilibrium ([[Essays/2017-07-20-sustainable-investing-principles-enable-nash-equilibrium-optimalbest-outcome|Investing Using Complex Systems Principles Enable Nash Equilibrium: Optimal or Best Outcome]]). In 2025 I updated that work for today's small-cap markets, detailing the structural imbalances that keep them from working ([[Essays/2025-04-11-phoenix-investing-complex-systems-principles-applied-to-micro-to-mid-capital-investing|Nash Equilibrium, Complex Systems Investing, Phoenixes Rising]]). I didn't have every answer, and I didn't need one to start. That is the first permaculture principle, observe: you can't fix what you don't understand.
 
 The investing version is simple. The structure of a deal decides who keeps the return, more than the skill of the people in it. Each principle above is that same idea applied to a different layer: technology, capital, energy.
 
 ## Critical nodes (May 2020)
 
-In May 2020, as bailouts steadied the markets, I wrote about critical nodes. Centralized systems depend on a few nodes, each one a single point of failure, which makes them fragile at the core. Bailouts make markets look stable because they follow past patterns, but those patterns eventually stop predicting the future. The alternative I proposed was ecosystem design: diversity and resilience built from the bottom up, one project and one fund at a time. ([Critical Nodes and Financial Bailouts](https://garden.pythiacapital.io/Essays/2020-05-08-critical-nodes-and-financial-bailouts))
+In May 2020, as bailouts steadied the markets, I wrote about critical nodes. Centralized systems depend on a few nodes, each one a single point of failure, which makes them fragile at the core. Bailouts make markets look stable because they follow past patterns, but those patterns eventually stop predicting the future. The alternative I proposed was ecosystem design: diversity and resilience built from the bottom up, one project and one fund at a time. ([[Essays/2020-05-08-critical-nodes-and-financial-bailouts|Critical Nodes and Financial Bailouts]])
 
 This month's outages are the same map, drawn on a different layer.
 
 ## Practicing it (May 2026)
 
-Principles are cheap if you don't act on them. In May I moved my own work off single-vendor software onto open, modular tools I control. For a small practice, it looked like overkill at the time. After this month it looks like ordinary prudence. ([Security by Design](https://garden.pythiacapital.io/Essays/2026-05-04-security-by-design))
+Principles are cheap if you don't act on them. In May I moved my own work off single-vendor software onto open, modular tools I control. For a small practice, it looked like overkill at the time. After this month it looks like ordinary prudence. ([[Essays/2026-05-04-security-by-design|Security by Design]])
 
 ## What one company taught me
 
@@ -100,7 +100,7 @@ That case is where my "mustard seed insights" began: a small, dated insight that
 
 ## Earn a yield: who pays when it breaks
 
-Real yield is value a system generates for itself, so it can keep going without anyone's permission. Circular deals only imitate it. When the same small circle funds, buys from and lends to one another, everyone's numbers lean on the same expected growth, and the "yield" is really one party's money passing through the others. ([Earn a Yield](https://garden.pythiacapital.io/Essays/2026-07-01-earn-a-yield))
+Real yield is value a system generates for itself, so it can keep going without anyone's permission. Circular deals only imitate it. When the same small circle funds, buys from and lends to one another, everyone's numbers lean on the same expected growth, and the "yield" is really one party's money passing through the others. ([[Essays/2026-07-01-earn-a-yield|Earn a Yield]])
 
 The inversion is in who carries the cost. The people who earn the most from circular deals are rarely the ones who suffer when they blow up. The edge does. The cleanup arrives as bailouts for the center, new rules written around the largest players, and compliance costs small builders can't carry. Each round hurts regular people, flattens the edge and concentrates more power at the center.
 
@@ -151,11 +151,11 @@ The principles are free. They always were. The work is applying them one company
 
 ## Why I read it this way
 
-As a kid I tutored geometry. It was never the arithmetic that drew me. It was the shapes and the patterns. I came to investing through pharmaceutical and medical sales, then Columbia Business School and Wall Street: sell-side research at Kidder Peabody, where I wrote one of the first reports on healthcare IT; business development at Synetic (now WebMD); the buy side at The Kaufmann Fund; and a small-cap portfolio at Citibank, before founding Sherbrook Capital and then Pythia. Through all of it, my strength was connecting dots in unusual ways: synthesizing wide-ranging information, bridging perspectives that rarely meet, and finding the opportunities and risks others overlook. ([My Journey from Wall Street to the Edge of Chaos](https://garden.pythiacapital.io/Essays/2023-06-22-my-journey-from-wall-street-to-the-edge-of-chaos))
+As a kid I tutored geometry. It was never the arithmetic that drew me. It was the shapes and the patterns. I came to investing through pharmaceutical and medical sales, then Columbia Business School and Wall Street: sell-side research at Kidder Peabody, where I wrote one of the first reports on healthcare IT; business development at Synetic (now WebMD); the buy side at The Kaufmann Fund; and a small-cap portfolio at Citibank, before founding Sherbrook Capital and then Pythia. Through all of it, my strength was connecting dots in unusual ways: synthesizing wide-ranging information, bridging perspectives that rarely meet, and finding the opportunities and risks others overlook. ([[Essays/2023-06-22-my-journey-from-wall-street-to-the-edge-of-chaos|My Journey from Wall Street to the Edge of Chaos]])
 
 ## Go deeper
 
-- **[What I Saw in 2022](https://garden.pythiacapital.io/Patterns-at-the-Edge/what-i-saw-in-2022):** the public summary of the 2022 work, principle by principle, with what happened next.
+- **[[Patterns-at-the-Edge/what-i-saw-in-2022|What I Saw in 2022]]:** the public summary of the 2022 work, principle by principle, with what happened next.
 - **[The Pythia Scrolls](https://edge.pythiacapital.io/scrolls):** an invitation-only research membership for LP-level investors and serial entrepreneurs who invest their own capital directly. Each Scroll follows a living-systems trend over time, across eight broad areas: edge AI and robotics, regenerative agriculture, energy, quantum, health, Web3, cybernetics and the fringe. The opportunities fall out of the trends: Phoenix investing in overlooked public companies, and Hub & Spoke opportunities in private companies for members to explore on their own. Members also get the full coherence reports, the complete 2022 ebook and the What If series.
 - **[The Edge of Chaos Collective](https://edge.pythiacapital.io/collective):** a home for builders at the edge, from founders with an idea or a product in the garage to enablers who bring patient capital, skills or networks. Not a deal room: a place to be seen clearly and supported early.
 - **[The Coherence Lab Letter](https://buttondown.com/LynnMarie?tag=Garden):** free, and carries new garden notes as they're published.
