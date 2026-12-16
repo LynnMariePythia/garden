@@ -41,6 +41,9 @@ A decade of writing (2016–2026). Browse newest first or search by topic.
 ### [[Patterns-at-the-Edge/index|Patterns at the Edge]]
 Vision pieces and trend observations. What I'm seeing at the edges of chaos, and why coherence matters more than prediction.
 
+### [[Comics/index|The Oracle Detective]]
+Comics from the edge. My cartoon alter ego finds the blind spots, laughs at patterns (never people), and hands you a magnifying glass.
+
 ### [[Framework/index|Framework]]
 The Living Systems Investing methodology. How permaculture principles, complexity science, and pattern recognition converge into a practical investment framework.
 
