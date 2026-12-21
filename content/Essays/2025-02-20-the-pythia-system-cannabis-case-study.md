@@ -20,7 +20,7 @@ To learn more about Pythia Capital's services, [click here](https://edge.pythiac
 
 ### See Slide Link to Slides Below that Accompany the Video Link Above:
 
-[**CLICK HERE FOR CANNABIS CASE STUDY SLIDES**](https://mega.nz/file/VqwB3bRT#barqNpbVaLQcTpDW0xbkDIE0UG5qIzC1KQOrUU1GVJE)
+[**CLICK HERE FOR CANNABIS CASE STUDY SLIDES**](https://edge.pythiacapital.io/phoenix-case-study-gw-pharmaceuticals.pdf)
 
 - Learn how an integration of ancient wisdom and Nature’s complex intelligence gives an investor an edge investing in risky new areas.
 - Our highly integrated investment process helps investors better use the right and left brain to analyze investment opportunities in a more integrated way.

@@ -13,6 +13,16 @@ You can follow this path, or wander. Either way, you'll find the connections.
 
 ---
 
+## Choose Your Door
+
+**If you're building something:** **[[../Patterns-at-the-Edge/2026-11-30-the-pollock-method-and-the-blue-cap|The Pollock Method and the Blue Cap]]** (November 2026)
+How the method works, from chaos and dreams to AI and dated records, and why it ends with builders in baseball caps. Written for founders, makers and misfits whose work doesn't fit the venture template.
+
+**If you're investing:** **[[../Patterns-at-the-Edge/what-i-saw-in-2022|What I Saw in 2022]]** (2022, annotated)
+A dated record, principle by principle, of what the lens saw in early 2022 and what happened next. The clearest way to tell foresight from hindsight.
+
+---
+
 ## If You Read One Essay
 
 **[[../Essays/2026-11-07-new-investment-models-needed-the-whole-capital-stack|New Investment Models Needed, Revisited: Structure Across the Whole Capital Stack]]** (November 2026)
@@ -98,4 +108,4 @@ This is a digital garden, not a linear book. Follow your curiosity. Use the sear
 
 *Browse all essays → [[../Essays/index|Essays]]*
 
-*Ongoing analysis → [The Pythia Scrolls](https://edge.pythiacapital.io)*
+*Ongoing analysis → [The Pythia Scrolls](https://edge.pythiacapital.io/scrolls)*
