@@ -12,13 +12,16 @@ The Oracle Detective is my cartoon alter ego. She carries a magnifying glass, fi
 
 ---
 
-## Start with the first cases
+## Start here
 
-1. **[[Comics/2026-12-16-everyone-is-their-own-oracle|Everyone Is Their Own Oracle]]:** what kind of oracle this is.
-2. **[[Comics/2026-12-16-which-one-is-real|Which One Is Real?]]:** meet the Detective.
-3. **[[Comics/2026-12-16-not-impact-structure|Not Impact. Structure.]]:** the question I get most.
-4. **[[Comics/2026-12-16-the-inverted-turing-test|The Inverted Turing Test]]:** when warmth gets called "AI slop."
-5. **[[Comics/2026-12-16-the-report-in-the-storage-box|The Report in the Storage Box]]:** forecasts age, principles don't.
+1. **[[Comics/2026-12-16-everyone-is-their-own-oracle|Everyone Is Their Own Oracle]]:** you can learn to see for yourself.
+2. **[[Comics/2026-12-16-which-one-is-real|Which One Is Real?]]:** then trust what you see.
+3. **[[Comics/2026-12-16-not-impact-structure|Not Impact. Structure.]]:** look underneath the label.
+4. **[[Comics/2026-12-16-the-inverted-turing-test|The Inverted Turing Test]]:** even warmth can get mistaken for a machine.
+5. **[[Comics/2026-12-16-the-report-in-the-storage-box|The Report in the Storage Box]]:** some things were true all along, and it took time for them to come back around.
+6. **[[Comics/2026-12-28-remember-the-loop|Remember the Loop]]:** and it works best when we do it together.
+
+The last one sends you back to the first. **It's a loop.** So you can start with any of them and find your way to the rest.
 
 ---
 
