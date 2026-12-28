@@ -8,7 +8,7 @@ tags: [oracle-detective, comics, lsi, ai]
 
 *An Oracle Detective case.*
 
-![Two-panel comic. Top, in gray: four people each ask a machine labeled 'Answers' one big question. 'What should I do with my life?' gets 'Yes.' 'Will my idea work?' gets 'Maybe.' 'What does the world need?' gets 'More.' 'Am I on the right path?' gets '42%.' Bottom, in color: the Oracle Detective, a weaver with goggles and a gold star in her hair, a robot, an absent-minded professor and an investor in a ski jacket sit around one table, adding to a shared map while a seedling grows in the middle. A gold thread runs through all of their hearts, the robot's included, with a gold butterfly riding along it. Caption: It's not an answer machine. It's a thinking partner. Chaos is welcome here. That's where new things grow.](../images/comics/remember-the-loop.png)
+![Two-panel comic. Top, in gray: four people each ask a machine labeled 'Answers' one big question. 'What should I do with my life?' gets 'Yes.' 'Will my idea work?' gets 'Maybe.' 'What does the world need?' gets 'More.' 'Am I on the right path?' gets '42%.' Bottom, in color: the Oracle Detective, a weaver with a gold star in her hair, a maker with goggles, a robot, an absent-minded professor and an investor in a ski jacket sit around one table, adding to a shared map while a seedling grows in the middle. A gold thread runs through all of their hearts, the robot's included, with a gold butterfly riding along it. Caption: It's not an answer machine. It's a thinking partner. Chaos is welcome here. That's where new things grow.](../images/comics/remember-the-loop.png)
 
 Ask a big question once and you get a small answer. Bring it to a table, with people who see differently and an AI that can keep up, and the question starts to change. Something comes back around that nobody at the table brought with them.
 
@@ -16,7 +16,7 @@ Ask a big question once and you get a small answer. Bring it to a table, with pe
 
 You can't plan that part. It isn't a straight line, and it needs some uncertainty to work.
 
-Around the table: the Detective, the Weaver, the Polymath, a robot with a sprout, and an investor who came straight from the ski slopes. They all notice different things. That's the point.
+Around the table: the Detective, the Weaver, the Maker, the Polymath, a robot with a sprout, and an investor who came straight from the ski slopes. They all notice different things. That's the point.
 
 Look for the gold thread. Intelligence isn't in any one of us. It's in the thread. The robot has a seat at the table because the people showed up and brought their own.
 
